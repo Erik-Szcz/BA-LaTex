@@ -1,0 +1,35 @@
+%\definecolor{listingcolor}{RGB}{0,133,198}
+%\definecolor{listingcolor}{RGB}{17,100,224}
+\definecolor{listingcolor}{RGB}{15,72,153}
+
+
+\lstset{
+  basicstyle=\ttfamily,
+  keywordstyle=\fontfamily{lmss}\bfseries,
+  tabsize=2,
+  inputencoding=utf8/latin1,
+  floatplacement=htb}
+
+\lstdefinestyle{block}{
+  basicstyle=\color{listingcolor}\ttfamily,
+  breaklines,
+  breakindent=10pt}
+
+\lstdefinestyle{numberedblock}{
+  style=block,
+  numbers=left,
+  numberstyle=\scriptsize,
+  xleftmargin=20pt,
+  frame=leftline}
+
+
+\lstdefinelanguage{BibTeX}
+  {keywords={%
+      @article,@book,@collectedbook,@conference,@electronic,@ieeetranbstctl,%
+      @inbook,@incollectedbook,@incollection,@injournal,@inproceedings,%
+      @manual,@mastersthesis,@misc,@patent,@periodical,@phdthesis,@preamble,%
+      @proceedings,@standard,@string,@techreport,@unpublished%
+      },
+   comment=[l][\itshape]{@comment},
+   sensitive=false,
+  }

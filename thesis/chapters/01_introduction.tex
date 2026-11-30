@@ -1,0 +1,229 @@
+\chapter{Introduction}
+\label{ch:introduction}
+
+The understanding of where users look while they interact with a user interface has long been
+of interest to researchers and designers alike. The underlaying assumption, commonly known as
+the \emph{eye-mind hypothesis}, states that there is a close relationship between what the eyes
+are looking at and what the mind is currently processing \cite{ball2021}. Therefore, the recording
+of eye movements provides not only a trace of where a user is looking, but also an index of where
+their attention is directed at while they work with an interface. This makes eye tracking a
+valuable instrument for the evaluation of user interfaces, as it can reveal problems that users
+themselves are often unable to verbalise.
+
+Traditionally, eye tracking requires dedicated hardware, which is both expensive and demanding
+to operate. However, in recent years, a number of open-source libraries have emerged that estimate
+gaze positions from the images of an ordinary webcam. These software-based approaches promise to
+make eye tracking accessible to a much wider audience. Despite these developments it remains largely
+unclear how well they perform and whether their output is sufficient for practical use in UI research.
+
+The topic of this thesis is the design and implementation of an experimental environment in which
+several software-based eye tracking libraries can be operated simultaneously under identical
+conditions. These conditions are essential in providing the data, which allows a fair comparison
+of the libraries' performance. In the following sections, a brief overview of the current state of
+eye tracking in the context of Human-Computer interaction (HCI) and User Experience (UX) research
+is given, motivation the need for such a comparison. Afterwards, the problems that arise when
+comparing these libraries are analysed and finally followed by the objectives of this thesis and
+the limitations of its scope.
+
+\section{Situation}
+\label{ch:situation}
+
+Eye tracking has become an established method for investigation how people perceive and
+interact with visual information. As early as 1999, Goldberg and Kotval demonstrated that
+measurements derived from fixations and scanpaths are capable of revealing usability problems
+in interface designs \cite{goldberg1999}. At the time, eye tracking in usability research
+was still in its infancy and mostly limited to studies of menu search strategies and
+website features \cite{ball2021}. Since then, the number of eye tracking studies in UX and HCI
+research has increased significantly. This was aided by the improved availability of eye trackers
+in both academic and commercial contexts \cite{ball2021}. Today, eye tracking is applied in fields
+as diverse as psychology, marketing, medicine, driving safety and education \cite{molina2025}.
+
+In UX and HCI research, the raw gaze data is rarely of interest on its own. Instead, it is
+condensed into higher-level metrics that can be interpreted with regard to the interface
+under investigation. The most important of these relate to \emph{fixations}, which are movements
+in which the eye is relatively stationary and information is taken in, \emph{saccades}, the rapid
+movements between fixations and \emph{scanpaths}, the sequences of fixations and saccades
+over time \cite{ball2021}. Metrics such as the number and duration of fixations, the time until
+an element is first fixated on, or the length of a scanpath allow conclusions about how
+effectively a user searches an interface and how difficult it is to process the presented
+information \cite{goldberg1999,ball2021}. Recent work by Falkowska et al.\ showed in a study
+with 102 participants that such metrics can objectively quantify usability differences between
+interface variants, supporting the use of eye tracking as a complement to A/B testing \cite{falkowska2025}.
+
+The vast majority of this research relies on dedicated hardware. The most widely used approach
+today is infrared-based video-oculagrapgy, in which a camera records the reflection of infrared
+light on the cornea and estimates the gaze direction from its position relative to the centre of the
+pupil\cite{falkowska2025}. Such systems are characterised by parameters such as their sampling frequency,
+which ranges from 25 to 2000\,Hz, their accuracy and precision and the size of the \emph{head box}, that
+is, the range in which participants can move without losing calibration \cite{falkowska2025}.
+
+While these systems provide precise data, operating them requires considerable effort. The
+study by Goldberg and Kotval, for instance, used a chin rest to keep the participants' head
+at a fixed distance from the screen and participants had to perform the experiment without their
+corrective lenses, since these produce additional reflections that interfere with the tracking \cite{goldberg1999}.
+Even contemporary guidelines emphasise the need to control environmental conditions such as lighting, to
+adjust the physical setup for each participant and to perform a careful calibration before each 
+session \cite{molina2025}. Even under such controlled conditions, a share of the recorded samples
+is typically lost, while at the same time preventing some participants to be tracked at all \cite{molina2025}.
+
+As an alternative to dedicated hardware, \emph{software-based} eye tracking has gained attention.
+Here, gaze is estimated solely from the images of a standard webcam using methods from computer Vision
+and machine learning. Several open-source libraries implement this idea, among them OpenFace \cite{baltrusaitis2018},
+WebGazer.js \cite{papoutsaki2016}, GazeTracking \cite{lame_gazetracking}, EyeGestures \cite{nativesensors_eyegestures},
+GazeML \cite{park2018} and L2CS-Net \cite{abdelrahman2023}. These libraries follow very different
+approaches, ranging from classical image processing for locating the pupil, over model-based methods
+that fit a face and eye model, to regression on eye image patches and deep-learning models that
+estimate gaze angles directly from the appearance of the face.
+
+
+% ------------------------------------------------------------
+\section{Motivation}
+\label{sec:motivation}
+
+For many research groups and companies, especially smaller ones, the cost of acquiring and operating
+a hardware eye tracker is difficult to justify relative to the benefit it may provide. Furthermore,
+the need for a controlled laboratory setup restricts eye tracking to specialised facilities and makes
+it impractical for larger studies or remote settings in which participants take part from their own devices.
+
+Software-based eye tracking could alleviate these limitations. Since it requires nothing more than
+a webcam, which is built into most laptops and is commonly available for desktop computers. These factors
+would allow eye tracking to be used by a much wider audience and in settings where dedicated hardware
+is not feasible. Ball and Richardson already point out that the increasing availability of eye tracking
+in everyday devices presents a major opportunity for remote, large-scale usability studies \cite{ball2021}.
+
+In practice, however, the results delivered by software-based libraries are inconsistent.
+Their accuracy depends heavily on environmental factors such as lighting, camera quality, viewing
+distance and head movements, which are precisely the factors that already challenge hardware-based systems \cite{molina2025}.
+Each library was evaluated by its authors using their own datasets, hardware, participants and metrics.
+The published results therefore reflect the respective test conditions as much as the quality of
+the underlying algorithm. As a consequence of these factors, it is currently unclear which library
+performs best under which conditions and whether any of them are sufficiently accurate to derive
+the higher-level metrics that UX and HCI research derives the most value from.
+
+For researchers who consider using software-based eye tracking, this means that choosing a library is
+largely a matter of trial and error. A comparison of the libraries under identical conditions would
+provide a common basis for this decision-making and help researchers judge whether software-based eye
+tracking is sufficient for their particular use case. The vision of this thesis is the creation of an experimental
+environment that enables such a comparison by recording comparable data for several libraries at the same
+time.
+
+
+\section{Problem Analysis}
+\label{sec:problem analysis}
+
+The central problem this thesis addresses is that open-source eye tracking libraries differ
+in their approach, output, calibration and runtime environment. Additionally, each library has
+been evaluated under their own conditions making it hard to compare their performance under the
+same conditions or to judge whether they are suitable for specific UX research tasks. A closer look
+reveals several issues that make a direct comparison difficult and that need to be addressed by
+the experimental environment.
+
+\paragraph{Heterogeneity of Approaches.}
+The libraries are based on fundamentally different technical approaches. GazeTracking locates
+the pupil using classical image processing on facial landmarks \cite{lame_gazetracking}, whereas
+OpenFace derives a gaze vector from a fitted face and eye model \cite{baltrusaitis2018}. WebGazer.js
+maps eye image patches to screen position using a regression model \cite{papoutsaki2016}, while
+GazeML and L2CS-Net employ neural networks to detect eye region landmarks or to estimate gaze angles
+directly \cite{park2018,abdelrahman2023}. Each of these approaches react differently to lighting,
+head pose, camera resolution and participant characteristics such as glasses or eye color.
+Consequently, results obtained for one approach cannot simply be transferred to another and 
+a comparison must cover a range of conditions rather than a single setting.
+
+\paragraph{Heterogeneity of Outputs and Calibration.}
+The libraries also differ considerably in the data they produce. Some provide a point in screen
+coordinates, while others output a three-dimensional gaze vector, gaze angles or merely the position
+of the pupil together with a coarse gaze direction. Similarly, some libraries require no calibration
+at all, others are calibrated implicitly through user interaction such as mouse clicks and others
+again rely on their own calibration procedures. To be compared, these outputs need to be converted
+into a common format and the calibration needs to be performed in a way that does not favour any
+single library. Calibrating each library separately would not only prolong the session but also
+allow the participants' posture and level of fatigue to change between runs, which in turn affects
+the calibration quality.
+
+\paragraph{Heterogeneity of Runtime Environments.}
+The libraries are implemented in different programming languages and run in different Environments,
+including the web browser, native C++ and Python with various deep learning frameworks. Some of them
+even require a GPU to achieve real-time performance. Additionally, a webcam can usually only be accessed
+by a single process at a time, which means that several libraries cannot simply be run on the same
+participant simultaneously. Recording them one after another, on the other hand, would reintroduce
+exactly the differences in conditions that a fair comparison aims to eliminate. Finally, the sampling
+frequency a library actually achieves depends on its computational cost and the hardware it runs on
+and therefore cannot be taken from the nominal frame rate of the camera.
+
+\paragraph{Missing Ground Truth.}
+To determine the accuracy of a library, its estimated gaze positions need to be compared against
+the position the participant was actually looking at. Without a hardware eye tracker as a reference,
+this ground truth has to be established through the design of the study itself, for instance by
+presenting stimuli at known positions and assuming that participants fixate them as instructed.
+Since the eye does not settle on a new target instantly, the data needs to be processed carefully
+so that saccades and other transitions do not distort the results.
+
+\paragraph{Relevance for UX Research.}
+Low-level measures such as accuracy and precision alone do not answer the question that matters
+for practical use. UX and HCI research relies on higher-level metrics such as fixations, scanpaths
+and dwell times on areas of interests (AOIs) \cite{goldberg1999,ball2021}. It is unclear whether
+the accuracy, precision and sampling rate of software-based libraries are sufficient to derive these
+metrics reliably and under which conditions they fail. A comparison that is meaningful for UX research
+must therefore also assess whether the libraries are able to reproduce known differences between
+interface variants, similar to the A/B comparison performed by Falkowska et al. \ \cite{falkowska2025}.
+
+\section{Objective and Scope}
+\label{sec:objective and scope}
+The main objective of this thesis is the creation of an experimental environment in order to
+conduct a user study that yields sufficient data to compare different software-based eye
+tracking libraries with regard to a predefined set of parameters. This needs to be achieved through
+the solving of the problems described in the previous section. The solution therefore has to include
+capturing the camera stream once and distributing it to all integrated libraries, converting their
+heterogeneous output into a common data format, calibrating all libraries and logging all data
+together with the position of the presented stimuli. Based on this environment, a set of test
+scenarios it to be designed that target parameters such as accuracy, precision, effective sampling
+frequency, head-movement tolerance and data loss. In addition, a task on an example user interface
+is to be used to examine whether the libraries are able to provide the higher-level metrics required
+in UX research. Finally, a user study is to be conducted with the developed environment and the
+collected data is to be evaluated.
+
+The scope of this thesis is derived from the problems outlined in Section~\ref{sec:problem analysis}.
+The following topics, while closely related, are considered out of scope:
+
+\begin{itemize}
+    \item This thesis does not aim to develop a new gaze estimation algorithm or to improve upon
+    existing ones. Furthermore, the integrated libraries are used as provided and no additional training
+    or fine-tuning of the underlying model is performed.
+
+    \item Only software-based eye tracking using a single standard webcam in a desktop setting is
+    considered. Mobile devices, head-mounted or glasses-based eye trackers and setups with multiple
+    or specialised cameras are not addressed.
+    
+    \item A direct comparison against a hardware-based eye tracker is not part of this thesis.
+    Instead, the ground truth is derived from the known positions of the presented stimuli.
+    
+    \item Only open-source libraries are considered, as commercial solutions typically do not
+    allow the level of access required to integrate them into a shared environment.
+    
+    \item Eye tracking is considered solely as a measurement instrument for research. The use of
+    gaze as an input modality for interacting with a system is out of scope.
+    
+    \item The thesis does not intend to provide a general proof of the relationship between eye
+    movement metrics and usability. Based on existing research \cite{goldberg1999,ball2021,falkowska2025},
+    it is assumed that such a relationship exists.
+\end{itemize}
+
+
+\section{Outline}
+\label{sec:outline}
+
+In this chapter, the current situation of eye tracking in UX and HCI research was outlined and
+the need for a comparison of software-based eye tracking libraries under identical conditions
+was motivated. The remainder of this thesis is structured the following way:
+Chapter~\ref{chap:stateoftheart}, \emph{State of the Art}, derives the requirements for the experimental
+environment from the problems identified in this chapter and reviews existing software-based eye
+tracking libraries as well as previous approaches to their evaluation with regard to these requirements.
+Based on the identified shortcomings, Chapter~\ref{chap:concept}, \emph{Concept}, presents the design
+of the experimental environment, including its architecture, the shared calibration procedure
+and the test scenarios of the study. Chapter~\ref{chap:implementation}, \emph{implementation}, details
+the technical realisation of this concept and the reasoning behind the chosen technologies.
+In Chapter~\ref{chap:evaluation}, \emph{Evaluation}, the user study conducted with the environment
+is described, and the collected data is analysed to compare the libraries and to assess whether the
+requirements have been met. Finally Chapter~\ref{chap:conclusion}, \emph{Conclusion}, summarises the
+findings and contributions of this thesis, discusses its limitations and provides suggestions
+for future work.

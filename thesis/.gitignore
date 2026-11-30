@@ -1,0 +1,17 @@
+/thesis.pdf
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lol
+*.lot
+*.out
+*.run.xml
+*.toc
+*.tdo
+*.synctex.gz
+/_unused/

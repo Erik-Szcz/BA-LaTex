@@ -1,0 +1,198 @@
+% !TeX program = latexmk
+% !BIB TS-program = biber
+%
+% Bachelor thesis -- Software-Based Eye Tracking
+% Based on the TU Chemnitz thesis template (tuc-latex/abschlussarbeit).
+%
+% Build:  latexmk thesis.tex      (settings in .latexmkrc: pdflatex + biber)
+%
+\documentclass[twoside,a4paper,11pt,openright]{report}
+
+
+%
+% Draft switch: set to \drafttrue while writing (TODO notes visible),
+% \draftfalse for the final submission (all TODO notes disappear).
+%
+\newif\ifdraft
+\drafttrue
+
+
+%
+% Base packages (from the TUC template).
+%
+\usepackage[utf8]{inputenc}	% input encoding setting
+\usepackage[ngerman,main=english]{babel}	% English hyphenation, German for the declaration
+\usepackage{newpxtext}		% font palatino
+\usepackage{newpxmath}		% matching math-font
+\usepackage[T1]{fontenc}	% font encoding setting
+\usepackage{amsmath}		% math extensions
+\usepackage{microtype}		% improved microtypography
+\usepackage{csquotes}		% contextual quotes
+\usepackage{calc}		% calculation of tex dimensions
+\usepackage[%
+  inner=25mm,%
+  outer=35mm,%
+  top=25mm,%
+  bottom=30mm,%
+  includeheadfoot,%
+  headheight=14pt,%
+  marginparwidth=25mm%
+]{geometry}			% adjustment of type area
+\usepackage{parskip}		% no indentation
+\usepackage{emptypage}		% no page numbers on empty pages
+\usepackage{array}		% table extension
+\usepackage{graphicx}		% integration of graphics
+\usepackage{float}		% adjustment of floating environments
+\usepackage{fancyhdr}		% customization of headers and footers
+
+
+%
+% Additional packages for this thesis.
+%
+\usepackage{xcolor}		% colours
+\usepackage{booktabs}		% nice table rules (\toprule, \midrule, \bottomrule)
+\usepackage{tabularx}		% tables with auto-width columns
+\usepackage{subcaption}		% sub-figures
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{listings}		% source code listings
+\usepackage{listingsutf8}	% UTF-8 in listings (needed by latex/listings.tex)
+\usepackage{siunitx}		% units: \SI{30}{\hertz}, \SI{60}{\centi\metre}
+\sisetup{per-mode=symbol}
+\usepackage{tikz}		% diagrams (architecture, pipelines)
+\usetikzlibrary{arrows.meta,positioning,shapes,fit}
+\usepackage{pgfplots}		% plots directly from CSV study data
+\pgfplotsset{compat=1.18}
+\usepackage[printonlyused]{acronym}	% list of abbreviations
+
+\usepackage[%
+  backend=biber,%
+  style=ieee,%			% numeric [1] style, as in the vision document
+  sorting=none,%		% numbered in order of first citation
+  maxbibnames=6,%
+]{biblatex}
+\addbibresource{bibliography.bib}
+
+
+%
+% hyperref must be loaded (almost) last; cleveref after it.
+%
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}	% \cref{fig:x} -> "Figure 3.1"
+
+
+%
+% Helpers for writing. todonotes are hidden automatically in final mode.
+%
+\ifdraft
+  \usepackage[colorinlistoftodos]{todonotes}
+\else
+  \usepackage[disable]{todonotes}
+\fi
+\usepackage{lipsum}		% dummy text -- remove once all chapters have content
+
+% Insert line numbers for correction notes.
+%\usepackage[switch*]{lineno}
+%\linenumbers
+
+
+%
+% Template helper files (not meant to be edited).
+%
+\let\myinput\input
+
+\myinput{latex/float}		% adjustments for float environments
+\myinput{latex/titlepage}	% format template for the cover sheet
+\myinput{latex/simplesection}	% simple headings for task, abstract, etc.
+\myinput{latex/declaration}	% format template for the statement of authorship
+\myinput{latex/listings}	% listing styles (block, numberedblock)
+\myinput{latex/fancyhdr}	% running chapter/section titles in the header
+%\myinput{latex/linespace_mod}	% extended line spacing in floats/footnotes
+
+% English phrases for the title page (the template defaults are German).
+\renewcommand{\tuctitledegreephrase}{to obtain the academic degree}
+\renewcommand{\tuctitleauthorphrase}{submitted by}
+
+
+%
+% Thesis metadata -- used in the PDF properties.
+%
+\newcommand{\thesistitle}{Software-Based Eye Tracking: A Comparative Analysis of Open-Source Gaze Estimation Libraries}
+\newcommand{\thesisauthor}{Erik Szczesny}
+\hypersetup{pdftitle={\thesistitle}, pdfauthor={\thesisauthor}}
+
+
+\begin{document}
+%
+% Front matter
+%
+\pagenumbering{roman}
+
+\input{content/titlepage}
+
+\cleardoublepage
+\input{content/abstract}
+
+\cleardoublepage
+\input{content/topic}
+
+\cleardoublepage
+\tableofcontents
+
+\cleardoublepage
+\listoffigures
+\listoftables
+
+\cleardoublepage
+\input{content/acronyms}
+
+\ifdraft
+  \cleardoublepage
+  \listoftodos
+\fi
+
+
+%
+% Main part -- one file per chapter in chapters/
+%
+\cleardoublepage
+\pagenumbering{arabic}
+
+\include{chapters/01_introduction}
+\include{chapters/02_background}
+\include{chapters/03_concept}
+\include{chapters/04_implementation}
+\include{chapters/05_study}
+\include{chapters/06_results}
+\include{chapters/07_discussion}
+\include{chapters/08_conclusion}
+
+
+%
+% Bibliography
+%
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{Bibliography}
+\printbibliography
+
+
+%
+% Appendix
+%
+\appendix
+\cleardoublepage
+\part*{Appendix}
+\addcontentsline{toc}{part}{Appendix}
+\markboth{}{}
+
+\include{chapters/A_appendix}
+
+
+%
+% Back matter
+%
+\cleardoublepage
+\input{content/acknowledgment}
+\cleardoublepage
+\input{content/declaration}
+\end{document}

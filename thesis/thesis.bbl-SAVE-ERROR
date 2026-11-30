@@ -1,0 +1,379 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{goldberg1999}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a6f3224965cda5a9851de8a327ef825c}{%
+           family={Goldberg},
+           familyi={G\bibinitperiod},
+           given={Joseph\bibnamedelima H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=b14d07beb6ee1154686fc1edd135db05}{%
+           family={Kotval},
+           familyi={K\bibinitperiod},
+           given={Xerxes\bibnamedelima P.},
+           giveni={X\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \strng{namehash}{a24160016022edc8e8184c0954a58e82}
+      \strng{fullhash}{a24160016022edc8e8184c0954a58e82}
+      \strng{fullhashraw}{a24160016022edc8e8184c0954a58e82}
+      \strng{bibnamehash}{a24160016022edc8e8184c0954a58e82}
+      \strng{authorbibnamehash}{a24160016022edc8e8184c0954a58e82}
+      \strng{authornamehash}{a24160016022edc8e8184c0954a58e82}
+      \strng{authorfullhash}{a24160016022edc8e8184c0954a58e82}
+      \strng{authorfullhashraw}{a24160016022edc8e8184c0954a58e82}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Industrial Ergonomics}
+      \field{number}{6}
+      \field{title}{Computer interface evaluation using eye movements: methods and constructs}
+      \field{volume}{24}
+      \field{year}{1999}
+      \field{pages}{631\bibrangedash 645}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1016/S0169-8141(98)00068-7
+      \endverb
+    \endentry
+    \entry{ball2021}{incollection}{}{}
+      \name{author}{2}{}{%
+        {{hash=f094abd9bfbdcd8f9f5db04c9a532199}{%
+           family={Ball},
+           familyi={B\bibinitperiod},
+           given={Linden\bibnamedelima J.},
+           giveni={L\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=933e7c4b25aa108631f635834b0c6dc0}{%
+           family={Richardson},
+           familyi={R\bibinitperiod},
+           given={Beth\bibnamedelima H.},
+           giveni={B\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=7a656d86b8ec6eeac32f4218319c1376}{%
+           family={Stuart},
+           familyi={S\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York, NY}%
+      }
+      \list{publisher}{1}{%
+        {Humana Press}%
+      }
+      \strng{namehash}{1bf3b2a421e828fcfb585572a1514326}
+      \strng{fullhash}{1bf3b2a421e828fcfb585572a1514326}
+      \strng{fullhashraw}{1bf3b2a421e828fcfb585572a1514326}
+      \strng{bibnamehash}{1bf3b2a421e828fcfb585572a1514326}
+      \strng{authorbibnamehash}{1bf3b2a421e828fcfb585572a1514326}
+      \strng{authornamehash}{1bf3b2a421e828fcfb585572a1514326}
+      \strng{authorfullhash}{1bf3b2a421e828fcfb585572a1514326}
+      \strng{authorfullhashraw}{1bf3b2a421e828fcfb585572a1514326}
+      \strng{editorbibnamehash}{7a656d86b8ec6eeac32f4218319c1376}
+      \strng{editornamehash}{7a656d86b8ec6eeac32f4218319c1376}
+      \strng{editorfullhash}{7a656d86b8ec6eeac32f4218319c1376}
+      \strng{editorfullhashraw}{7a656d86b8ec6eeac32f4218319c1376}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Eye Tracking: Background, Methods, and Applications}
+      \field{note}{Vision document lists 2021 -- check the year}
+      \field{series}{Neuromethods}
+      \field{title}{Eye Movement in User Experience and Human--Computer Interaction Research}
+      \field{volume}{183}
+      \field{year}{2022}
+      \field{pages}{165\bibrangedash 183}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1007/978-1-0716-2391-6_10
+      \endverb
+    \endentry
+    \entry{baltrusaitis2018}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=66df84f9a5b3fb42b542824373ee39f5}{%
+           family={Baltrušaitis},
+           familyi={B\bibinitperiod},
+           given={Tadas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=cc2f5bed30678b0a296101d1aad9c2eb}{%
+           family={Zadeh},
+           familyi={Z\bibinitperiod},
+           given={Amir},
+           giveni={A\bibinitperiod}}}%
+        {{hash=3507aa295ddb2ed3a8dcfb6a232b48bb}{%
+           family={Lim},
+           familyi={L\bibinitperiod},
+           given={Yao\bibnamedelima Chong},
+           giveni={Y\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=2b23af9d24a98a5912d3b7c941b08ed7}{%
+           family={Morency},
+           familyi={M\bibinitperiod},
+           given={Louis-Philippe},
+           giveni={L\bibinithyphendelim P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{7145eaea20703c0e78765d167e909706}
+      \strng{fullhash}{39a03abce933ea6dcf7e653ee0d465e9}
+      \strng{fullhashraw}{39a03abce933ea6dcf7e653ee0d465e9}
+      \strng{bibnamehash}{39a03abce933ea6dcf7e653ee0d465e9}
+      \strng{authorbibnamehash}{39a03abce933ea6dcf7e653ee0d465e9}
+      \strng{authornamehash}{7145eaea20703c0e78765d167e909706}
+      \strng{authorfullhash}{39a03abce933ea6dcf7e653ee0d465e9}
+      \strng{authorfullhashraw}{39a03abce933ea6dcf7e653ee0d465e9}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2018 13th IEEE International Conference on Automatic Face \& Gesture Recognition (FG 2018)}
+      \field{title}{{OpenFace} 2.0: Facial Behavior Analysis Toolkit}
+      \field{year}{2018}
+      \field{pages}{59\bibrangedash 66}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/FG.2018.00019
+      \endverb
+    \endentry
+    \entry{papoutsaki2016}{inproceedings}{}{}
+      \name{author}{6}{}{%
+        {{hash=bbe2f09b26238be11430f093f18b66ec}{%
+           family={Papoutsaki},
+           familyi={P\bibinitperiod},
+           given={Alexandra},
+           giveni={A\bibinitperiod}}}%
+        {{hash=0b05fc0ad90688b074812e5e69a795bc}{%
+           family={Sangkloy},
+           familyi={S\bibinitperiod},
+           given={Patsorn},
+           giveni={P\bibinitperiod}}}%
+        {{hash=6a31f3089e52baf6d9c895388f2faca3}{%
+           family={Laskey},
+           familyi={L\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod}}}%
+        {{hash=eaaea9b91775d1b795c8e0f9b16f628a}{%
+           family={Daskalova},
+           familyi={D\bibinitperiod},
+           given={Nediyana},
+           giveni={N\bibinitperiod}}}%
+        {{hash=500cc7438f13f409a2bd93a235a21469}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Jeff},
+           giveni={J\bibinitperiod}}}%
+        {{hash=797fc3624ba315db58eef7279ace5bf3}{%
+           family={Hays},
+           familyi={H\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {AAAI Press}%
+      }
+      \strng{namehash}{ab3a389ff6b9cf1679f9e9ef43654048}
+      \strng{fullhash}{ab1a2af41b4ce4cd324092ae331a1b3e}
+      \strng{fullhashraw}{ab1a2af41b4ce4cd324092ae331a1b3e}
+      \strng{bibnamehash}{ab1a2af41b4ce4cd324092ae331a1b3e}
+      \strng{authorbibnamehash}{ab1a2af41b4ce4cd324092ae331a1b3e}
+      \strng{authornamehash}{ab3a389ff6b9cf1679f9e9ef43654048}
+      \strng{authorfullhash}{ab1a2af41b4ce4cd324092ae331a1b3e}
+      \strng{authorfullhashraw}{ab1a2af41b4ce4cd324092ae331a1b3e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the Twenty-Fifth International Joint Conference on Artificial Intelligence (IJCAI 2016)}
+      \field{title}{{WebGazer}: Scalable Webcam Eye Tracking Using User Interactions}
+      \field{year}{2016}
+      \field{pages}{3839\bibrangedash 3845}
+      \range{pages}{7}
+    \endentry
+    \entry{gazetracking}{software}{}{}
+      \name{author}{1}{}{%
+        {{hash=4964b6b87db94155660a80de5abb2e9d}{%
+           family={Lamé},
+           familyi={L\bibinitperiod},
+           given={Antoine},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{4964b6b87db94155660a80de5abb2e9d}
+      \strng{fullhash}{4964b6b87db94155660a80de5abb2e9d}
+      \strng{fullhashraw}{4964b6b87db94155660a80de5abb2e9d}
+      \strng{bibnamehash}{4964b6b87db94155660a80de5abb2e9d}
+      \strng{authorbibnamehash}{4964b6b87db94155660a80de5abb2e9d}
+      \strng{authornamehash}{4964b6b87db94155660a80de5abb2e9d}
+      \strng{authorfullhash}{4964b6b87db94155660a80de5abb2e9d}
+      \strng{authorfullhashraw}{4964b6b87db94155660a80de5abb2e9d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Computer software}
+      \field{title}{{GazeTracking}}
+      \field{urlday}{30}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/antoinelame/GazeTracking
+      \endverb
+      \verb{url}
+      \verb https://github.com/antoinelame/GazeTracking
+      \endverb
+    \endentry
+    \entry{eyegestures}{software}{}{}
+      \name{author}{1}{}{%
+        {{hash=841ce29f8ed623dd5e8b7bbee35289fb}{%
+           family={{NativeSensors}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{841ce29f8ed623dd5e8b7bbee35289fb}
+      \strng{fullhash}{841ce29f8ed623dd5e8b7bbee35289fb}
+      \strng{fullhashraw}{841ce29f8ed623dd5e8b7bbee35289fb}
+      \strng{bibnamehash}{841ce29f8ed623dd5e8b7bbee35289fb}
+      \strng{authorbibnamehash}{841ce29f8ed623dd5e8b7bbee35289fb}
+      \strng{authornamehash}{841ce29f8ed623dd5e8b7bbee35289fb}
+      \strng{authorfullhash}{841ce29f8ed623dd5e8b7bbee35289fb}
+      \strng{authorfullhashraw}{841ce29f8ed623dd5e8b7bbee35289fb}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Computer software}
+      \field{title}{{EyeGestures}}
+      \field{urlday}{30}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/NativeSensors/EyeGestures
+      \endverb
+      \verb{url}
+      \verb https://github.com/NativeSensors/EyeGestures
+      \endverb
+    \endentry
+    \entry{park2018}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=e22ccf8828a5e97a79ea14fe456e8405}{%
+           family={Park},
+           familyi={P\bibinitperiod},
+           given={Seonwook},
+           giveni={S\bibinitperiod}}}%
+        {{hash=a3375eef042794de3835f9e098d796d2}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xucong},
+           giveni={X\bibinitperiod}}}%
+        {{hash=5153be8c2167a45315a4a73b5f626ab7}{%
+           family={Bulling},
+           familyi={B\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e4282a8b050f6ec88f43896369f6fe38}{%
+           family={Hilliges},
+           familyi={H\bibinitperiod},
+           given={Otmar},
+           giveni={O\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {ACM}%
+      }
+      \strng{namehash}{8ea721d4646785bdee6a63d2380a44c3}
+      \strng{fullhash}{a7249e9c4b11129e3c19d247ab15d666}
+      \strng{fullhashraw}{a7249e9c4b11129e3c19d247ab15d666}
+      \strng{bibnamehash}{a7249e9c4b11129e3c19d247ab15d666}
+      \strng{authorbibnamehash}{a7249e9c4b11129e3c19d247ab15d666}
+      \strng{authornamehash}{8ea721d4646785bdee6a63d2380a44c3}
+      \strng{authorfullhash}{a7249e9c4b11129e3c19d247ab15d666}
+      \strng{authorfullhashraw}{a7249e9c4b11129e3c19d247ab15d666}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 2018 ACM Symposium on Eye Tracking Research \& Applications (ETRA '18)}
+      \field{title}{Learning to Find Eye Region Landmarks for Remote Gaze Estimation in Unconstrained Settings}
+      \field{year}{2018}
+      \field{pages}{1\bibrangedash 10}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1145/3204493.3204545
+      \endverb
+    \endentry
+    \entry{abdelrahman2023}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=0284f15ee30cf338d7c72bf939312897}{%
+           family={Abdelrahman},
+           familyi={A\bibinitperiod},
+           given={Ahmed\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=e60ff2d094eeaa1b34a9a8dbccc06ea1}{%
+           family={Hempel},
+           familyi={H\bibinitperiod},
+           given={Thorsten},
+           giveni={T\bibinitperiod}}}%
+        {{hash=cf995ef42552631f57cd591b65ca6a31}{%
+           family={Khalifa},
+           familyi={K\bibinitperiod},
+           given={Aly},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e7c5d797daa370656e08d2fc9e1a2e4d}{%
+           family={Al-Hamadi},
+           familyi={A\bibinithyphendelim H\bibinitperiod},
+           given={Ayoub},
+           giveni={A\bibinitperiod}}}%
+        {{hash=2564130b5b028a7248c47f31c0acdf31}{%
+           family={Dinges},
+           familyi={D\bibinitperiod},
+           given={Laslo},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{efe3d5f9e9ed2f3141389513570e3355}
+      \strng{fullhash}{a9014d7a24337515a74bdc27de6d35b1}
+      \strng{fullhashraw}{a9014d7a24337515a74bdc27de6d35b1}
+      \strng{bibnamehash}{a9014d7a24337515a74bdc27de6d35b1}
+      \strng{authorbibnamehash}{a9014d7a24337515a74bdc27de6d35b1}
+      \strng{authornamehash}{efe3d5f9e9ed2f3141389513570e3355}
+      \strng{authorfullhash}{a9014d7a24337515a74bdc27de6d35b1}
+      \strng{authorfullhashraw}{a9014d7a24337515a74bdc27de6d35b1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2023 8th International Conference on Frontiers of Signal Processing (ICFSP)}
+      \field{title}{{L2CS-Net}: Fine-Grained Gaze Estimation in Unconstrained Environments}
+      \field{year}{2023}
+      \field{pages}{98\bibrangedash 102}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1109/ICFSP59764.2023.10372944
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
