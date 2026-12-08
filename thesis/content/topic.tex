@@ -6,9 +6,26 @@
 
 \bigskip
 
-The goal of this thesis is to develop an experimental environment for
-conducting a user study that yields sufficient data to compare different
-software-based eye tracking libraries based on different parameters.
-\todo{Replace with the official task description (Aufgabenstellung) once issued.}
+Eye tracking is an established method in Human-Computer Interaction (HCI) and User Experience (UX) research.
+It is used to evaluate user interfaces by measuring fixations, scanpaths and dwell times on areas of interest.
+Hardware eye trackers are precise, but they are expensive and require controlled conditions to operate.
+This limits eye tracking to specialised labs and prevents its use in larger or remote studies. Software-based eye tracking
+libraries estimate gaze using standard webcam images, which could make eye tracking available to smaller UX teams and
+research groups. However, the available open-source libraries differ in terms of their technical approach, output, calibration,
+and runtime environment. Each has been evaluated by its authors under different conditions. Therefore, it is unclear which
+library performs best in which conditions, and whether the quality of its data is sufficient enough to reliably derive the
+higher-level metrics used to evaluate web user interfaces.
+
+This thesis aims at a comparative user study that evaluates open-source gaze estimation libraries under identical experimental
+conditions. The libraries will be evaluated based on their data quality and suitability for the evaluation of web user interfaces.
+For this purpose, an extensible evaluation environment must be designed and implemented. This environment integrates libraries
+from different runtime environments through a uniform plugin interface and a common gaze data format. The libraries are then
+compared using a variety of metrics and evaluated based on those and their performance relative to each other.
+
+The objective of this thesis is to find an approach to compare software-based eye tracking libraries under identical conditions
+and to assess their suitability for UX research. This includes analysing the current state of the art in eye tracking for HCI
+and UX research, software-based gaze estimation and the evaluation of eye tracking data quality. The thesis also includes
+the design of a within-subject study,and a prototype implementation of the evaluation environment, as well as a user study
+and its statistical evaluation.
 \end{tucsimplesection}
 \vspace*{0pt plus 2.5fill}

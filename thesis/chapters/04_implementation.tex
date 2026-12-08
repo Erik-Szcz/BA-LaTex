@@ -1,20 +1,3 @@
 \chapter{Implementation}
 \label{ch:implementation}
 
-\section{Technology Stack}
-\section{Frame Capture and Distribution}
-\section{Library Adapters}
-% Example of a code listing (style "numberedblock" from latex/listings.tex):
-\begin{lstlisting}[style=numberedblock, language=Python, caption={Common gaze sample format (sketch).}, label={lst:sample}]
-@dataclass
-class GazeSample:
-    timestamp_ns: int
-    x: float          # screen coordinates
-    y: float
-    valid: bool
-    confidence: float | None = None
-\end{lstlisting}
-
-\section{Stimulus Presentation and Logging}
-\section{Analysis Pipeline}
-% Fixation/saccade detection (e.g. I-VT/I-DT) with identical thresholds for all libraries.
